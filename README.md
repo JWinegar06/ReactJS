@@ -1,2 +1,0 @@
-# ReactJS
-Intro to ReactJS
